@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Kreatif — Galeri Pinterest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- TAMPILAN AWAL (HERO) DENGAN BACKGROUND YANG BISA DIGANTI GAMBAR ANDA -->
+  <section id="beranda" class="hero">
+    <!-- GANTI FOTO BACKGROUND SLIDESHOW DI SINI (Rekomendasi: 1920x1080 px / rasio 16:9) -->
+    <div class="hero-slider" id="heroSlider">
+      <img class="hero-slide active" src="BG/BGW.jpg" alt="Background 1">
+      <img class="hero-slide" src="BG/BGW (1).jpg" alt="Background 2">
+      <img class="hero-slide" src="BG/BGW (2).jpg" alt="Background 3">
+    </div>
+    
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Muhammad Maulana Adani S.Pd</div>
+      <h1>Merangkai Ide Menjadi Visual yang Berkesan</h1>
+      <p>
+        Koleksi desain Feed Instagram, Story, Pamflet, dan Poster yang dibuat untuk berbagai organisasi, acara, dan kampanye digital.
+        Gulir ke bawah untuk menjelajahi setiap cerita.
+      </p>
+      <div class="hero-buttons">
+        <a href="#galeri" class="btn-primary">Lihat Galeri ↓</a>
+      </div>
+      <div class="hero-dots" id="heroDots" aria-label="Indikator slide background">
+        <button class="hero-dot active" type="button" data-slide="0" aria-label="Slide 1"></button>
+        <button class="hero-dot" type="button" data-slide="1" aria-label="Slide 2"></button>
+        <button class="hero-dot" type="button" data-slide="2" aria-label="Slide 3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAGIAN SELANJUTNYA: GALERI PINTEREST -->
+  <main id="galeri" class="portfolio-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Galeri Karya</h2>
+          <p>Arahkan kursor untuk animasi, klik gambar mana saja untuk memperbesar.</p>
+        </div>
+        <div class="filter-pills" role="tablist" aria-label="Filter kategori">
+          <button class="filter-btn active" type="button" data-filter="all">Semua</button>
+          <button class="filter-btn" type="button" data-filter="Story">Story</button>
+          <button class="filter-btn" type="button" data-filter="Feed">Feed</button>
+          <button class="filter-btn" type="button" data-filter="Pamflet">Pamflet</button>
+          <button class="filter-btn" type="button" data-filter="Poster">Poster</button>
+        </div>
+      </div>
+
+      <!-- Masonry Grid -->
+      <div class="masonry-grid" id="masonryGrid">
+
+  <!-- ==================== STORY (4 ITEM) ==================== -->
+  <article class="pin-card" data-category="Story" data-index="0">
+    <div class="pin-media">
+      <img src="GMBR/Story KMMY.jpg" alt="Story KMMY BK" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Story</span>
+      <h3 class="pin-title">Story KMMY BK</h3>
+      <p class="pin-desc">Instagram story kangmas mbak yu Prodi Bimbingan dan konseling Universitas PGRI Semarang tahun 2023.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Story" data-index="1">
+    <div class="pin-media">
+      <img src="GMBR/Story HIMA2.jpg" alt="Story HIMA 2" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Story</span>
+      <h3 class="pin-title">Story Ulang Tahun Organisasi</h3>
+      <p class="pin-desc">Instagram story Himpunan Mahasiswa Prodi Bimbingan dan konseling Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Story" data-index="2">
+    <div class="pin-media">
+      <img src="GMBR/Story HIMA3.jpg" alt="Story 3" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Story</span>
+      <h3 class="pin-title">Peringatan Hari Besar</h3>
+      <p class="pin-desc">Instagram story Himpunan Mahasiswa Prodi Bimbingan dan konseling Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Story" data-index="3">
+    <div class="pin-media">
+      <img src="GMBR/Story HIMA1.jpg" alt="Story 4" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Story</span>
+      <h3 class="pin-title">Story Berita</h3>
+      <p class="pin-desc">Instagram story Himpunan Mahasiswa Prodi Bimbingan dan konseling Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <!-- ==================== FEED (30 ITEM) ==================== -->
+  <article class="pin-card" data-category="Feed" data-index="4">
+    <div class="pin-media">
+      <img src="GMBR/Feed Hima  (1).jpg" alt="Feed HIMA BK 1" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed HIMA BK</h3>
+      <p class="pin-desc">Salah satu feed yang dibuat untuk salah satu postingan feed instagram himpunan mahasiswa BK UPGRIS.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="5">
+    <div class="pin-media">
+      <img src="GMBR/Feed Hima  (2).jpg" alt="Feed HIMA BK 2" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed HIMA BK Hari Guru</h3>
+      <p class="pin-desc">Instagram Feed Himpunan Mahasiswa Prodi Bimbingan dan konseling Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="6">
+    <div class="pin-media">
+      <img src="GMBR/Feed Hima  (3).jpg" alt="Feed HIMA BK 3" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed HIMA BK Hari Kesehatan Mental</h3>
+      <p class="pin-desc">Instagram Feed Himpunan Mahasiswa Prodi Bimbingan dan konseling Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="7">
+    <div class="pin-media">
+      <img src="GMBR/Feed Hima  (4).jpg" alt="Feed HIMA BK 4" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed HIMA BK Hari Pahlawan</h3>
+      <p class="pin-desc">Instagram Feed Himpunan Mahasiswa Prodi Bimbingan dan konseling Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="8">
+    <div class="pin-media">
+      <img src="GMBR/Feed Hima  (5).jpg" alt="Feed HIMA BK 5" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed HIMA BK TERASA</h3>
+      <p class="pin-desc">Instagram Feed Himpunan Mahasiswa Prodi Bimbingan dan konseling Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="9">
+    <div class="pin-media">
+      <img src="GMBR/Feed Hima  (6).jpg" alt="Feed HIMA BK 6" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed HIMA BK Rapat Kerja</h3>
+      <p class="pin-desc">Instagram Feed Himpunan Mahasiswa Prodi Bimbingan dan konseling Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="10">
+    <div class="pin-media">
+      <img src="GMBR/Feed Hima  (7).jpg" alt="Feed HIMA BK 7" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed HIMA BK Demisioner</h3>
+      <p class="pin-desc">Instagram Feed Himpunan Mahasiswa Prodi Bimbingan dan konseling Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="11">
+    <div class="pin-media">
+      <img src="GMBR/Feed Hima  (8).jpg" alt="Feed HIMA BK 8" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed HIMA BK KOMINFO</h3>
+      <p class="pin-desc">Instagram Feed Himpunan Mahasiswa Prodi Bimbingan dan konseling Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="12">
+    <div class="pin-media">
+      <img src="GMBR/Feed Hima  (9).jpg" alt="Feed HIMA BK 9" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed HIMA BK Jadwal</h3>
+      <p class="pin-desc">Instagram Feed Himpunan Mahasiswa Prodi Bimbingan dan konseling Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="13">
+    <div class="pin-media">
+      <img src="GMBR/Feed Hima  (10).jpg" alt="Feed HIMA BK 10" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed HIMA BK Sumpah Pemuda</h3>
+      <p class="pin-desc">Instagram Feed Himpunan Mahasiswa Prodi Bimbingan dan konseling Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="14">
+    <div class="pin-media">
+      <img src="GMBR/Feed KM7  (1).jpg" alt="Feed HIMA BK 11" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed Team Kampus Mengajar</h3>
+      <p class="pin-desc">Instagram Feed Kampus Mengajar batch 7 Nasional.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="15">
+    <div class="pin-media">
+      <img src="GMBR/Feed KM7  (2).jpg" alt="Feed HIMA BK 12" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed Kampus Mengajar Harian</h3>
+      <p class="pin-desc">Instagram Feed Kampus Mengajar batch 7 Nasional.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="16">
+    <div class="pin-media">
+      <img src="GMBR/Feed KM7  (3).jpg" alt="Feed HIMA BK 13" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed Kampus Mengajar Harian</h3>
+      <p class="pin-desc">Instagram Feed Kampus Mengajar batch 7 Nasional.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="17">
+    <div class="pin-media">
+      <img src="GMBR/Feed KM7  (4).jpg" alt="Feed HIMA BK 14" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed Kampus Mengajar Harian</h3>
+      <p class="pin-desc">Instagram Feed Kampus Mengajar batch 7 Nasional.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="18">
+    <div class="pin-media">
+      <img src="GMBR/Feed KM7  (5).jpg" alt="Feed HIMA BK 15" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed Kampus Mengajar Harian</h3>
+      <p class="pin-desc">Instagram Feed Kampus Mengajar batch 7 Nasional.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="19">
+    <div class="pin-media">
+      <img src="GMBR/Feed KM7  (6).jpg" alt="Feed HIMA BK 16" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed Kampus Mengajar Harian</h3>
+      <p class="pin-desc">Instagram Feed Kampus Mengajar batch 7 Nasional.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="20">
+    <div class="pin-media">
+      <img src="GMBR/Feed KM7  (7).jpg" alt="Feed HIMA BK 17" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed Kampus Mengajar Harian</h3>
+      <p class="pin-desc">Instagram Feed Kampus Mengajar batch 7 Nasional.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="21">
+    <div class="pin-media">
+      <img src="GMBR/Feed KM7  (8).jpg" alt="Feed HIMA BK 18" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed Kampus Mengajar Harian</h3>
+      <p class="pin-desc">Instagram Feed Kampus Mengajar batch 7 Nasional.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="22">
+    <div class="pin-media">
+      <img src="GMBR/Feed KMMY  (1).jpg" alt="Feed HIMA BK 19" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Photo Shoot KMMY</h3>
+      <p class="pin-desc">Instagram Feed kang mas mbak yu Prodi Bimbingan dan konseling Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="23">
+    <div class="pin-media">
+      <img src="GMBR/Feed KMMY  (2).jpg" alt="Feed HIMA BK 20" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Photo Shoot KMMY</h3>
+      <p class="pin-desc">Instagram Feed kang mas mbak yu Prodi Bimbingan dan konseling Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="24">
+    <div class="pin-media">
+      <img src="GMBR/Feed KMMY  (3).jpg" alt="Feed HIMA BK 21" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Logo KMMY</h3>
+      <p class="pin-desc">Instagram Feed kang mas mbak yu Prodi Bimbingan dan konseling Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="25">
+    <div class="pin-media">
+      <img src="GMBR/Feed KMMY  (4).jpg" alt="Feed HIMA BK 22" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Photo Shoot KMMY</h3>
+      <p class="pin-desc">Instagram Feed kang mas mbak yu Prodi Bimbingan dan konseling Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="26">
+    <div class="pin-media">
+      <img src="GMBR/Feed KMMY  (5).jpg" alt="Feed HIMA BK 23" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed Photo Shoot KMMY</h3>
+      <p class="pin-desc">Instagram Feed kang mas mbak yu Prodi Bimbingan dan konseling Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="27">
+    <div class="pin-media">
+      <img src="GMBR/Feed Spena  (1).jpg" alt="Feed HIMA BK 24" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Recap SPENA</h3>
+      <p class="pin-desc">Instagram Feed UKM Sahabat Peduli Napza Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="28">
+    <div class="pin-media">
+      <img src="GMBR/Feed Spena  (2).jpg" alt="Feed HIMA BK 25" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Spena Go To School</h3>
+      <p class="pin-desc">Instagram Feed UKM Sahabat Peduli Napza Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="29">
+    <div class="pin-media">
+      <img src="GMBR/Feed Spena  (3).jpg" alt="Feed HIMA BK 26" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed Hari Guru Nasional</h3>
+      <p class="pin-desc">Instagram Feed UKM Sahabat Peduli Napza Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="30">
+    <div class="pin-media">
+      <img src="GMBR/Feed Spena  (4).jpg" alt="Feed HIMA BK 27" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed Berita Napza</h3>
+      <p class="pin-desc">Instagram Feed UKM Sahabat Peduli Napza Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="31">
+    <div class="pin-media">
+      <img src="GMBR/Feed Spena  (5).jpg" alt="Feed HIMA BK 28" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed Kompilasi Mading</h3>
+      <p class="pin-desc">Instagram Feed UKM Sahabat Peduli Napza Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Feed" data-index="32">
+    <div class="pin-media">
+      <img src="GMBR/Feed Spena  (6).jpg" alt="Feed HIMA BK 29" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed Berita</h3>
+      <p class="pin-desc">Instagram Feed UKM Sahabat Peduli Napza Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+
+    <article class="pin-card" data-category="Feed" data-index="33">
+    <div class="pin-media">
+      <img src="GMBR/Feed Spena  (8).jpg" alt="Feed HIMA BK 30" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed Launching</h3>
+      <p class="pin-desc">Instagram Feed UKM Sahabat Peduli Napza Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+    <article class="pin-card" data-category="Feed" data-index="33">
+    <div class="pin-media">
+      <img src="GMBR/Feed Spena  (9).jpg" alt="Feed HIMA BK 30" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed UPGRIS</h3>
+      <p class="pin-desc">Instagram Feed UKM Sahabat Peduli Napza Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+  <article class="pin-card" data-category="Feed" data-index="33">
+    <div class="pin-media">
+      <img src="GMBR/Feed Spena  (10).jpg" alt="Feed HIMA BK 30" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed Logo</h3>
+      <p class="pin-desc">Instagram Feed UKM Sahabat Peduli Napza Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+    <article class="pin-card" data-category="Feed" data-index="33">
+    <div class="pin-media">
+      <img src="GMBR/Feed Spena  (11).jpg" alt="Feed HIMA BK 30" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Feed Hari Besar</h3>
+      <p class="pin-desc">Instagram Feed UKM Sahabat Peduli Napza Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+    <article class="pin-card" data-category="Feed" data-index="33">
+    <div class="pin-media">
+      <img src="GMBR/Feed Spena  (12).jpg" alt="Feed HIMA BK 30" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Podcast SPENA</h3>
+      <p class="pin-desc">Instagram Feed UKM Sahabat Peduli Napza Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+    <article class="pin-card" data-category="Feed" data-index="33">
+    <div class="pin-media">
+      <img src="GMBR/Feed Spena  (10).jpg" alt="Feed HIMA BK 30" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Feed</span>
+      <h3 class="pin-title">Logo SPENA</h3>
+      <p class="pin-desc">Instagram Feed UKM Sahabat Peduli Napza Universitas PGRI Semarang.</p>
+    </div>
+  </article>
+
+  <!-- ==================== PAMFLET (2 ITEM) ==================== -->
+  <article class="pin-card" data-category="Pamflet" data-index="34">
+    <div class="pin-media">
+      <img src="GMBR/Pamflet KMMY.jpg" alt="Pamflet KMMY" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Pamflet Pendaftaran KMMY</h3>
+      <p class="pin-desc">Pamflet pendaftaran kang mas mbak yu BK UPGRIS dari Himpunan Mahasiswa BK UPGRIS.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Pamflet" data-index="35">
+    <div class="pin-media">
+      <img src="GMBR/Pamflet Semnas.jpg" alt="Pamflet Seminar Nasional HIMA BK UPGRIS" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Pamflet Seminar Nasional HIMA BK UPGRIS</h3>
+      <p class="pin-desc">Pamflet pendaftaran seminar nasional dari himpunan mahasiswa bimbingan dan konseling upgris.</p>
+    </div>
+  </article>
+
+  <!-- ==================== POSTER (2 ITEM) ==================== -->
+  <article class="pin-card" data-category="Poster" data-index="36">
+    <div class="pin-media">
+      <img src="GMBR/MMT1.jpg" alt="MMT untuk pelatihan" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Poster</span>
+      <h3 class="pin-title">MMT untuk pelatihan</h3>
+      <p class="pin-desc">Desain MMT untuk pelatihan.</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Poster" data-index="37">
+    <div class="pin-media">
+      <img src="GMBR/MMT2.jpg" alt="Poster 2" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Poster</span>
+      <h3 class="pin-title">Belimbing X Terasa</h3>
+      <p class="pin-desc">Program kerja kolaborasi di HIMA BK UPGRIS.</p>
+    </div>
+  </article>
+
+  <!-- ==================== TAMBAHAN PAMFLET (15 ITEM) ==================== -->
+  <article class="pin-card" data-category="Pamflet" data-index="38">
+    <div class="pin-media">
+      <img src="GMBR/Pamft (1).jpg" alt="Pamflet 3" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Thumbnile youtube</h3>
+      <p class="pin-desc">Thumbnile youtube Muhammad Maulana Adani</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Pamflet" data-index="39">
+    <div class="pin-media">
+      <img src="GMBR/Pamft (2).jpg" alt="Pamflet 4" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Thumbnile youtube</h3>
+      <p class="pin-desc">Thumbnile youtube Hima BK UPGRIS</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Pamflet" data-index="40">
+    <div class="pin-media">
+      <img src="GMBR/Pamft (3).jpg" alt="Pamflet 5" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Thumbnile youtube</h3>
+      <p class="pin-desc">Thumbnile youtube Hima BK UPGRIS</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Pamflet" data-index="41">
+    <div class="pin-media">
+      <img src="GMBR/Pamft (4).jpg" alt="Pamflet 6" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Thumbnile youtube</h3>
+      <p class="pin-desc">Thumbnile youtube Hima BK UPGRIS</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Pamflet" data-index="42">
+    <div class="pin-media">
+      <img src="GMBR/Pamft (5).jpg" alt="Pamflet 7" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Pamflet Penelitian</h3>
+      <p class="pin-desc">Pamflet Penelitian di SLB Widhya Bhakti dan di SLBN Semarang</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Pamflet" data-index="43">
+    <div class="pin-media">
+      <img src="GMBR/Pamft (6).jpg" alt="Pamflet 8" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Logo Mister Mochi</h3>
+      <p class="pin-desc">Perusahaan yang sempat menggetarkan semarang selama 1 semester</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Pamflet" data-index="44">
+    <div class="pin-media">
+      <img src="GMBR/Pamft (7).jpg" alt="Pamflet 9" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Design Kupon Jalan Sehat</h3>
+      <p class="pin-desc">Kupon Jalan Sehat warga Matana Poncol Pekalongan</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Pamflet" data-index="45">
+    <div class="pin-media">
+      <img src="GMBR/Pamft (8).jpg" alt="Pamflet 10" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Thumbnile youtube</h3>
+      <p class="pin-desc">Thumbnile youtube Muhammad Maulana Adani</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Pamflet" data-index="46">
+    <div class="pin-media">
+      <img src="GMBR/Pamft (9).jpg" alt="Pamflet 11" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Thumbnile youtube</h3>
+      <p class="pin-desc">Thumbnile youtube Muhammad Maulana Adani</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Pamflet" data-index="47">
+    <div class="pin-media">
+      <img src="GMBR/Pamft (10).jpg" alt="Pamflet 12" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Thumbnile youtube</h3>
+      <p class="pin-desc">Thumbnile youtube Muhammad Maulana Adani</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Pamflet" data-index="48">
+    <div class="pin-media">
+      <img src="GMBR/Pamft (11).jpg" alt="Pamflet 13" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Thumbnile youtube</h3>
+      <p class="pin-desc">Thumbnile youtube Muhammad Maulana Adani</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Pamflet" data-index="49">
+    <div class="pin-media">
+      <img src="GMBR/Pamft (12).jpg" alt="Pamflet 14" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Thumbnile youtube</h3>
+      <p class="pin-desc">Thumbnile youtube Muhammad Maulana Adani</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Pamflet" data-index="50">
+    <div class="pin-media">
+      <img src="GMBR/Pamft (13).jpg" alt="Pamflet 15" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Thumbnile youtube</h3>
+      <p class="pin-desc">Thumbnile youtube Muhammad Maulana Adani</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Pamflet" data-index="51">
+    <div class="pin-media">
+      <img src="GMBR/Pamft (14).jpg" alt="Pamflet 16" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Thumbnile youtube</h3>
+      <p class="pin-desc">Thumbnile youtube Muhammad Maulana Adani</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Pamflet" data-index="52">
+    <div class="pin-media">
+      <img src="GMBR/Pamft (15).jpg" alt="Pamflet 17" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Thumbnile youtube</h3>
+      <p class="pin-desc">Thumbnile youtube Muhammad Maulana Adani</p>
+    </div>
+  </article>
+
+    <article class="pin-card" data-category="Pamflet" data-index="52">
+    <div class="pin-media">
+      <img src="GMBR/Pamft (16).jpg" alt="Pamflet 17" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Pamflet</span>
+      <h3 class="pin-title">Thumbnile youtube</h3>
+      <p class="pin-desc">Thumbnile youtube Muhammad Maulana Adani</p>
+    </div>
+  </article>
+
+  <!-- ==================== TAMBAHAN POSTER (3 ITEM) ==================== -->
+  <article class="pin-card" data-category="Poster" data-index="53">
+    <div class="pin-media">
+      <img src="GMBR/Pos (1).jpg" alt="Poster 3" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Poster</span>
+      <h3 class="pin-title">MMT MUSYDA IMABKIN</h3>
+      <p class="pin-desc">Desain MMT Biasa</p>
+    </div>
+  </article>
+
+  <article class="pin-card" data-category="Poster" data-index="54">
+    <div class="pin-media">
+      <img src="GMBR/Pos (2).jpg" alt="Poster 4" loading="lazy" />
+      <span class="pin-hover-badge">Klik untuk perbesar</span>
+    </div>
+    <div class="pin-info">
+      <span class="pin-category">Poster</span>
+      <h3 class="pin-title">Ular Tangga LitNum</h3>
+      <p class="pin-desc">Ular tangga literasi dan numerasi km 7</p>
+    </div>
+  </article>
+
+
+</div>
+
+  <!-- LIGHTBOX MODAL (MEMBESAR SAAT GAMBAR DIKLIK) -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-dialog">
+      <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Tutup">&times;</button>
+      <div class="lightbox-image-wrap">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <div class="lightbox-meta">
+        <div>
+          <span id="lightboxCat" class="pin-category"></span>
+          <h3 id="lightboxTitle" style="font-size: 1.45rem; font-weight: 800; margin: 6px 0 10px;"></h3>
+          <p id="lightboxDesc" style="color: var(--text-secondary); font-size: 0.95rem;"></p>
+        </div>
+        <div class="lightbox-nav">
+          <button id="prevBtn" class="btn-icon" type="button">← Sebelumnya</button>
+          <button id="nextBtn" class="btn-icon" type="button">Berikutnya →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       POPUP KONTAK MENGAMBANG (POJOK KIRI BAWAH — ISI LINK ANDA DI SINI)
+       ======================================================================== -->
+  <div class="floating-widget floating-left">
+    <div class="float-stack">
+      <div id="contactPopup" class="float-popup" aria-label="Menu Kontak">
+        <!-- 1. LINK WHATSAPP -->
+        <a href="https://wa.me/62895358551087" target="_blank" rel="noopener noreferrer" class="popup-icon-btn" title="WhatsApp" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </a>
+        <!-- 2. LINK INSTAGRAM (Ganti href dengan link Instagram Anda) -->
+        <a href="https://instagram.com/dany.biasahaja" target="_blank" rel="noopener noreferrer" class="popup-icon-btn" title="Instagram" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <!-- 3. LINK LINKEDIN (Ganti href dengan link LinkedIn Anda) -->
+        <a href="https://www.linkedin.com/in/muhammad-maulana-adani-14ab98432" target="_blank" rel="noopener noreferrer" class="popup-icon-btn" title="LinkedIn" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <!-- 4. LINK EMAIL (Ganti href dengan alamat email Anda) -->
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=adanimaulana6@gmail.com" class="popup-icon-btn" title="Email" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+
+      <button id="contactToggle" class="float-fab" type="button" title="Kontak" aria-label="Buka Kontak">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       POPUP TEMA (LIGHT/DARK) & PEMUTAR MUSIK MENGAMBANG (POJOK KANAN BAWAH)
+       ======================================================================== -->
+  <div class="floating-widget floating-right">
+    <!-- Tombol Musik Minimalis (Otomatis Putar Saat Mengunjungi Web) -->
+    <div class="float-stack">
+      <button id="musicToggle" class="float-fab" type="button" title="Putar / Jeda Musik" aria-label="Putar atau Jeda Musik">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      </button>
+    </div>
+
+    <!-- Tombol Light / Dark Mode Otomatis Berganti Saat Diklik -->
+    <div class="float-stack">
+      <button id="themeToggle" class="float-fab" type="button" title="Ganti Light / Dark Mode" aria-label="Ganti Light atau Dark Mode">
+        <svg id="themeActiveIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- FILE AUDIO LATAR (MASUKKAN FILE LAGU .MP3 ANDA DI SINI) -->
+  <audio id="bgMusic" loop autoplay preload="auto">
+    <!-- Contoh di VS Code: <source src="audio/lagu-anda.mp3" type="audio/mpeg" /> -->
+    <source src="ADD/lukrembo - sunset.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- NOTIFIKASI UNDUH CV (MUNCUL DARI SAMPING KANAN ATAS TIAP 15 DETIK) -->
+<div id="cvToast" class="cv-toast" data-src="ADD/CV Muhammad Maulana Adani (1).pdf" role="status" aria-live="polite">
+  <a id="cvToastLink" href="ADD/CV Muhammad Maulana Adani (1).pdf" download class="cv-toast-link">
+    <span class="cv-toast-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+        <polyline points="7 10 12 15 17 10"/>
+        <line x1="12" y1="15" x2="12" y2="3"/>
+      </svg>
+    </span>
+    <span class="cv-toast-text">Unduh CV</span>
+  </a>
+  <button id="cvToastClose" class="cv-toast-close" type="button" aria-label="Tutup">&times;</button>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

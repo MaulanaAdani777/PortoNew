@@ -1,15 +1,40 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="id" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rekam Jejak Galeri Dany</title>
+  <title>Portofolio Kreatif — Galeri Pinterest</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+
+
+
+<!-- Lapisan gelap tipis di belakang teks (atur tingkat gelapnya di CSS) -->
+<div id="openingBackdrop" class="opening-backdrop" aria-hidden="true"></div>
+
+<!-- Video langsung menjadi elemen utama dengan blend mode screen -->
+<div id="openingScreen" class="opening-screen" aria-hidden="true">
+  <video
+    id="openingVideo"
+    class="opening-video"
+    src="BG/1001329646.mp4"
+    playsinline
+    preload="auto"
+  ></video>
+</div>
+
+<!-- Tombol awal terpisah agar tidak ikut efek blend mode -->
+<button id="openingStartBtn" class="opening-start-btn" type="button">
+  Wellcome
+</button>
+
+
+
+
 
   <!-- TAMPILAN AWAL (HERO) DENGAN BACKGROUND YANG BISA DIGANTI GAMBAR ANDA -->
   <section id="beranda" class="hero">

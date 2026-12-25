@@ -1,3 +1,52 @@
+
+
+
+const openingScreen = document.getElementById('openingScreen');
+const openingBackdrop = document.getElementById('openingBackdrop');
+const openingVideo = document.getElementById('openingVideo');
+const openingStartBtn = document.getElementById('openingStartBtn');
+
+if (openingScreen && openingVideo) {
+  document.body.style.overflow = 'hidden';
+
+  function closeOpening() {
+    if (openingScreen.classList.contains('hide')) return;
+    openingScreen.classList.add('hide');
+    openingBackdrop?.classList.add('hide');
+    openingStartBtn?.classList.add('hide');
+    document.body.style.overflow = '';
+    setTimeout(() => {
+      openingScreen.remove();
+      openingBackdrop?.remove();
+      openingStartBtn?.remove();
+    }, 800);
+  }
+
+  function startOpeningWithSound() {
+    openingStartBtn?.classList.add('hide');
+    openingVideo.muted = false;
+    openingVideo.currentTime = 0;
+    openingVideo.play().catch(() => {
+      // Cadangan jika browser tetap menahan audio
+      openingVideo.muted = true;
+      openingVideo.play();
+    });
+    setTimeout(closeOpening, 4800);
+  }
+
+  openingStartBtn?.addEventListener('click', startOpeningWithSound);
+  openingVideo.addEventListener('ended', closeOpening);
+}
+
+
+
+
+
+
+
+
+
+    
     (function () {
       // =========================================================================
       // 1. TEMPAT GANTI GAMBAR BACKGROUND AWAL (HERO) YANG BISA DIUBAH-UBAH
